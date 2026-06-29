@@ -1,0 +1,94 @@
+{
+  "posts": [
+    {
+      "id": "bd704853-38f0-4d8f-8f50-d84bc73523c2",
+      "title": "My First Day as an Engineering Intern at Arab Contractors",
+      "slug": "my-first-day-as-an-engineering-intern-at-arab-contractors-1782666586206",
+      "body": "# My First Day as an Engineering Intern at Arab Contractors\n\nIt was a Sunday morning in July when I walked through the gates of Arab Contractors' site office in 6th of October City for the first time. I'd been preparing for weeks — reviewing drawings, brushing up on construction terminology — but nothing quite prepares you for the real thing.\n\n## The Scale of It\n\nThe project was a mixed-use infrastructure development. Standing on site, looking at the foundation work already underway, I had one of those humbling moments where you realize how much you still have to learn. The blueprints I'd studied suddenly had *weight* and *scale* — things you simply can't get from a screen.\n\n## What I Worked On\n\nMy first assignment was deceptively simple: help the lead engineer do a quantity take-off for a section of HVAC ductwork. It took me twice as long as it should have. Every mistake taught me something:\n\n- Always cross-reference the plan view with the section view before noting dimensions\n- Material specifications matter as much as geometry — same duct, different gauge, different cost\n- Ask before you assume. The senior engineer had 20 years of experience and was happy to explain anything\n\n## What Surprised Me Most\n\nThe communication. Engineering on site isn't just about calculations — it's about translating between the drawing and the workers, between the client and the contractor, between yesterday's plan and today's reality. \n\nI watched the site engineer handle three simultaneous problems in an hour — a supply delay, a design change request, and a safety incident — with a calm that I genuinely aspired to.\n\n## Takeaway\n\nThe gap between university and site is real, but it's bridgeable. The fundamentals hold. The physics doesn't change. What changes is that the stakes are real, the deadlines are real, and the concrete is very, very heavy.\n\nI came home that evening exhausted and excited in equal measure. That's a good sign.",
+      "tags": [
+        "internship",
+        "career",
+        "cairo"
+      ],
+      "published": true,
+      "createdAt": "2026-06-28T17:09:46.207Z",
+      "updatedAt": "2026-06-28T17:09:46.207Z"
+    },
+    {
+      "id": "c4b50226-848f-4b59-b246-a0897a99f106",
+      "title": "Why I Chose Mechanical Engineering (And Why I'd Choose It Again)",
+      "slug": "why-i-chose-mechanical-engineering-and-why-id-choose-it-again-1782666586211",
+      "body": "# Why I Chose Mechanical Engineering (And Why I'd Choose It Again)\n\nPeople ask me this question a lot, usually with a raised eyebrow that implies they're waiting for me to admit I regret it. I don't.\n\n## The Honest Answer\n\nWhen I was 17 and filling out university application forms, my reasoning was not especially sophisticated. I liked physics. I was good at maths. I had taken apart and (mostly) reassembled enough household appliances to know I liked understanding how things worked.\n\nCairo University's Faculty of Engineering had a reputation. Mechanical seemed like the broadest choice — a foundation for everything. So I chose it.\n\n## What I Didn't Expect\n\nI didn't expect thermodynamics to be beautiful. I mean that seriously. The idea that you can describe the behavior of steam inside a turbine with a handful of equations — equations that are the same whether you're in Cairo, Tokyo, or Mars — is genuinely wonderful to me.\n\nI didn't expect to spend so many late nights on fluid dynamics problems and feel *good* about it. There is something satisfying about a convergent solution that I cannot fully explain.\n\n## The Hard Parts\n\nLet's be honest. Some of it was difficult in the wrong ways.\n\n- Manufacturing processes coursework felt disconnected from reality for the first two years\n- The lab equipment was sometimes older than our professors\n- Finding relevant internships in Cairo takes networking that nobody teaches you\n\nNone of these are reasons to regret the choice. They're reasons to improve the system — and to be resourceful.\n\n## Where I Am Now\n\nFresh graduate. Looking for my first real role. The job market is competitive and the economy is not making it easier. But I have a degree that taught me to solve problems systematically, a graduation project I'm proud of, and enough stubbornness to see things through.\n\nI'd choose mechanical engineering again. Probably on the first try, not even needing the raised eyebrow as a prompt.",
+      "tags": [
+        "engineering",
+        "university",
+        "personal"
+      ],
+      "published": true,
+      "createdAt": "2026-06-28T17:09:46.211Z",
+      "updatedAt": "2026-06-28T17:09:46.211Z"
+    },
+    {
+      "id": "620e1ea4-3b86-4076-8d47-952b978c3038",
+      "title": "A Guide to ANSYS for Absolute Beginners (From Someone Who Was One)",
+      "slug": "a-guide-to-ansys-for-absolute-beginners-from-someone-who-was-one-1782666586212",
+      "body": "# A Guide to ANSYS for Absolute Beginners\n\nWhen my professor first told our class we'd be using ANSYS for our finite element analysis assignments, I nodded confidently and then went home and panicked. The software looked like it had been designed by committee in 1987 and never apologized for it.\n\nThree years later, I used it for my graduation project and got an Excellent. Here's what I wish someone had told me at the start.\n\n## First: Understand What It Actually Does\n\nANSYS is a simulation platform. At its core, it takes a physical object (your geometry), applies material properties and boundary conditions, breaks the problem into thousands of tiny elements (the \"mesh\"), and solves a system of equations to predict behavior — stress, temperature, fluid flow, vibration.\n\nBefore touching the software, you need to be clear on:\n\n1. **What are you simulating?** Structural stress? Thermal transfer? Fluid flow?\n2. **What are your boundary conditions?** Where is it fixed? What loads apply? What temperature?\n3. **What result do you need?** Maximum stress? Safety factor? Temperature distribution?\n\nGet these three things clear on paper before you open ANSYS.\n\n## The Workflow (Simplified)\n\n```\nGeometry → Material Properties → Mesh → Boundary Conditions → Solve → Results\n```\n\nEach step affects the next. A badly meshed model will give you fast, wrong answers. A well-meshed model with wrong boundary conditions will give you slow, wrong answers. There are many ways to be wrong.\n\n## Meshing: The Part Everyone Underestimates\n\nYour mesh is your approximation of reality. Finer mesh = more accurate = slower. The trick is to refine where it matters (stress concentrations, curved surfaces, areas of interest) and keep it coarse where it doesn't.\n\nUse **hex elements** where you can. They're more accurate than tets for most structural problems. ANSYS Mechanical will try to talk you into tetrahedral elements for complex geometries — sometimes that's the right call, sometimes you need to put in the work for a structured hex mesh.\n\n## Common Mistakes I Made\n\n- Not checking units. Always verify your unit system is consistent before solving.\n- Over-constraining the model. Real parts are rarely rigidly fixed on all faces.\n- Trusting the first result. Always do a mesh sensitivity study.\n- Ignoring warnings in the solver output. They're warnings for a reason.\n\n## The Thing Nobody Tells You\n\nANSYS rewards patience and punishes shortcuts. The more time you spend understanding the physics of your problem before touching the software, the better your results will be.\n\nGood luck. It gets less overwhelming, I promise.",
+      "tags": [
+        "engineering",
+        "software",
+        "tutorial",
+        "ANSYS"
+      ],
+      "published": true,
+      "createdAt": "2026-06-28T17:09:46.212Z",
+      "updatedAt": "2026-06-28T17:09:46.212Z"
+    },
+    {
+      "id": "cfd46056-7959-4152-886d-6f7b213a3c7c",
+      "title": "My First Day as an Engineering Intern at Arab Contractors",
+      "slug": "my-first-day-as-an-engineering-intern-at-arab-contractors-1782730031781",
+      "body": "# My First Day as an Engineering Intern at Arab Contractors\n\nIt was a Sunday morning in July when I walked through the gates of Arab Contractors' site office in 6th of October City for the first time. I'd been preparing for weeks — reviewing drawings, brushing up on construction terminology — but nothing quite prepares you for the real thing.\n\n## The Scale of It\n\nThe project was a mixed-use infrastructure development. Standing on site, looking at the foundation work already underway, I had one of those humbling moments where you realize how much you still have to learn. The blueprints I'd studied suddenly had *weight* and *scale* — things you simply can't get from a screen.\n\n## What I Worked On\n\nMy first assignment was deceptively simple: help the lead engineer do a quantity take-off for a section of HVAC ductwork. It took me twice as long as it should have. Every mistake taught me something:\n\n- Always cross-reference the plan view with the section view before noting dimensions\n- Material specifications matter as much as geometry — same duct, different gauge, different cost\n- Ask before you assume. The senior engineer had 20 years of experience and was happy to explain anything\n\n## What Surprised Me Most\n\nThe communication. Engineering on site isn't just about calculations — it's about translating between the drawing and the workers, between the client and the contractor, between yesterday's plan and today's reality. \n\nI watched the site engineer handle three simultaneous problems in an hour — a supply delay, a design change request, and a safety incident — with a calm that I genuinely aspired to.\n\n## Takeaway\n\nThe gap between university and site is real, but it's bridgeable. The fundamentals hold. The physics doesn't change. What changes is that the stakes are real, the deadlines are real, and the concrete is very, very heavy.\n\nI came home that evening exhausted and excited in equal measure. That's a good sign.",
+      "tags": [
+        "internship",
+        "career",
+        "cairo"
+      ],
+      "published": true,
+      "createdAt": "2026-06-29T10:47:11.782Z",
+      "updatedAt": "2026-06-29T10:47:11.783Z"
+    },
+    {
+      "id": "041598a0-1a07-44f8-bfb8-ffc3d541f72c",
+      "title": "Why I Chose Mechanical Engineering (And Why I'd Choose It Again)",
+      "slug": "why-i-chose-mechanical-engineering-and-why-id-choose-it-again-1782730031788",
+      "body": "# Why I Chose Mechanical Engineering (And Why I'd Choose It Again)\n\nPeople ask me this question a lot, usually with a raised eyebrow that implies they're waiting for me to admit I regret it. I don't.\n\n## The Honest Answer\n\nWhen I was 17 and filling out university application forms, my reasoning was not especially sophisticated. I liked physics. I was good at maths. I had taken apart and (mostly) reassembled enough household appliances to know I liked understanding how things worked.\n\nCairo University's Faculty of Engineering had a reputation. Mechanical seemed like the broadest choice — a foundation for everything. So I chose it.\n\n## What I Didn't Expect\n\nI didn't expect thermodynamics to be beautiful. I mean that seriously. The idea that you can describe the behavior of steam inside a turbine with a handful of equations — equations that are the same whether you're in Cairo, Tokyo, or Mars — is genuinely wonderful to me.\n\nI didn't expect to spend so many late nights on fluid dynamics problems and feel *good* about it. There is something satisfying about a convergent solution that I cannot fully explain.\n\n## The Hard Parts\n\nLet's be honest. Some of it was difficult in the wrong ways.\n\n- Manufacturing processes coursework felt disconnected from reality for the first two years\n- The lab equipment was sometimes older than our professors\n- Finding relevant internships in Cairo takes networking that nobody teaches you\n\nNone of these are reasons to regret the choice. They're reasons to improve the system — and to be resourceful.\n\n## Where I Am Now\n\nFresh graduate. Looking for my first real role. The job market is competitive and the economy is not making it easier. But I have a degree that taught me to solve problems systematically, a graduation project I'm proud of, and enough stubbornness to see things through.\n\nI'd choose mechanical engineering again. Probably on the first try, not even needing the raised eyebrow as a prompt.",
+      "tags": [
+        "engineering",
+        "university",
+        "personal"
+      ],
+      "published": true,
+      "createdAt": "2026-06-29T10:47:11.788Z",
+      "updatedAt": "2026-06-29T10:47:11.788Z"
+    },
+    {
+      "id": "70c7f269-de08-4d61-b5ad-d3c49e43a79c",
+      "title": "A Guide to ANSYS for Absolute Beginners (From Someone Who Was One)",
+      "slug": "a-guide-to-ansys-for-absolute-beginners-from-someone-who-was-one-1782730031789",
+      "body": "# A Guide to ANSYS for Absolute Beginners\n\nWhen my professor first told our class we'd be using ANSYS for our finite element analysis assignments, I nodded confidently and then went home and panicked. The software looked like it had been designed by committee in 1987 and never apologized for it.\n\nThree years later, I used it for my graduation project and got an Excellent. Here's what I wish someone had told me at the start.\n\n## First: Understand What It Actually Does\n\nANSYS is a simulation platform. At its core, it takes a physical object (your geometry), applies material properties and boundary conditions, breaks the problem into thousands of tiny elements (the \"mesh\"), and solves a system of equations to predict behavior — stress, temperature, fluid flow, vibration.\n\nBefore touching the software, you need to be clear on:\n\n1. **What are you simulating?** Structural stress? Thermal transfer? Fluid flow?\n2. **What are your boundary conditions?** Where is it fixed? What loads apply? What temperature?\n3. **What result do you need?** Maximum stress? Safety factor? Temperature distribution?\n\nGet these three things clear on paper before you open ANSYS.\n\n## The Workflow (Simplified)\n\n```\nGeometry → Material Properties → Mesh → Boundary Conditions → Solve → Results\n```\n\nEach step affects the next. A badly meshed model will give you fast, wrong answers. A well-meshed model with wrong boundary conditions will give you slow, wrong answers. There are many ways to be wrong.\n\n## Meshing: The Part Everyone Underestimates\n\nYour mesh is your approximation of reality. Finer mesh = more accurate = slower. The trick is to refine where it matters (stress concentrations, curved surfaces, areas of interest) and keep it coarse where it doesn't.\n\nUse **hex elements** where you can. They're more accurate than tets for most structural problems. ANSYS Mechanical will try to talk you into tetrahedral elements for complex geometries — sometimes that's the right call, sometimes you need to put in the work for a structured hex mesh.\n\n## Common Mistakes I Made\n\n- Not checking units. Always verify your unit system is consistent before solving.\n- Over-constraining the model. Real parts are rarely rigidly fixed on all faces.\n- Trusting the first result. Always do a mesh sensitivity study.\n- Ignoring warnings in the solver output. They're warnings for a reason.\n\n## The Thing Nobody Tells You\n\nANSYS rewards patience and punishes shortcuts. The more time you spend understanding the physics of your problem before touching the software, the better your results will be.\n\nGood luck. It gets less overwhelming, I promise.",
+      "tags": [
+        "engineering",
+        "software",
+        "tutorial",
+        "ANSYS"
+      ],
+      "published": true,
+      "createdAt": "2026-06-29T10:47:11.789Z",
+      "updatedAt": "2026-06-29T10:47:11.789Z"
+    }
+  ],
+  "admin": {
+    "username": "taqi",
+    "password": "$2b$10$GOVN/jj2Ww.H1XZ2oY75X.uFMhn6PVRm..OJlgesa9u9Egp5B/6py"
+  }
+}
